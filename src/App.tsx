@@ -1,96 +1,99 @@
-import { useState } from 'react'
-import { horarios } from './data'
+import { useMemo, useState } from 'react'
+import { horarios } from './data/index'
 import YearSidebar from './components/YearSidebar'
-import WeeklyGrid, { type BloqueGrilla } from './components/WeeklyGrid'
+import WeeklyGrid from './components/WeeklyGrid'
+import { actualizarColores, construirHorario } from './utils/horario'
 import './App.css'
-
-const bloquesPrueba: BloqueGrilla[] = [
-  {
-    id: 'preview-1',
-    titulo: 'Introducción a las Ciencias Políticas',
-    detalle: 'Grupo 1 · Dr. Mario Vargas',
-    dia: 'lunes',
-    inicioMin: 525,
-    finMin: 615,
-    colorIndice: 1,
-    enChoque: false,
-  },
-  {
-    id: 'preview-2',
-    titulo: 'Teoría Política I',
-    detalle: 'Grupo 2 · MSc. Lucía Arce',
-    dia: 'lunes',
-    inicioMin: 585,
-    finMin: 660,
-    colorIndice: 2,
-    enChoque: true,
-  },
-  {
-    id: 'preview-3',
-    titulo: 'Historia Política Boliviana',
-    detalle: 'Grupo 1 · Lic. Sofía Maldonado',
-    dia: 'lunes',
-    inicioMin: 660,
-    finMin: 750,
-    colorIndice: 3,
-    enChoque: false,
-  },
-  {
-    id: 'preview-4',
-    titulo: 'Derecho Constitucional',
-    detalle: 'Grupo 2 · Dr. Samuel Terceros',
-    dia: 'viernes',
-    inicioMin: 1155,
-    finMin: 1245,
-    colorIndice: 4,
-    enChoque: false,
-  },
-]
 
 function App() {
   const [seleccion, setSeleccion] = useState<Record<string, string>>({})
+  const [colores, setColores] = useState<Record<string, number>>({})
+
+  const resultado = useMemo(
+    () => construirHorario(horarios.materias, seleccion, colores),
+    [seleccion, colores],
+  )
 
   const coloresPorMateria = Object.keys(seleccion).reduce<
     Record<string, number>
-  >((colores, materiaId, indice) => {
-    colores[materiaId] = (indice % 8) + 1
-    return colores
+  >((coloresElegidos, materiaId) => {
+    const color = colores[materiaId]
+
+    if (color !== undefined) {
+      coloresElegidos[materiaId] = color
+    }
+
+    return coloresElegidos
   }, {})
 
+  const materiasConChoque = Array.from(
+    new Set(
+      resultado.bloques
+        .filter((bloque) => bloque.enChoque)
+        .map((bloque) => bloque.titulo),
+    ),
+  )
+
   function onSeleccionar(materiaId: string, grupoId: string | null) {
-    setSeleccion((seleccionActual) => {
-      const siguienteSeleccion = { ...seleccionActual }
+    const nuevaSeleccion = { ...seleccion }
 
-      if (grupoId === null) {
-        delete siguienteSeleccion[materiaId]
-      } else {
-        siguienteSeleccion[materiaId] = grupoId
-      }
+    if (grupoId === null) {
+      delete nuevaSeleccion[materiaId]
+    } else {
+      nuevaSeleccion[materiaId] = grupoId
+    }
 
-      return siguienteSeleccion
-    })
+    setSeleccion(nuevaSeleccion)
+    setColores(actualizarColores(colores, nuevaSeleccion))
+  }
+
+  function limpiarSeleccion() {
+    setSeleccion({})
+    setColores({})
   }
 
   return (
-    // TEMPORAL: se reemplaza en la tarea 12
-    <div className="app-preview">
-      <YearSidebar
-        materias={horarios.materias}
-        seleccion={seleccion}
-        coloresPorMateria={coloresPorMateria}
-        onSeleccionar={onSeleccionar}
-      />
-      <main className="app-preview__main">
-        <p className="app-preview__eyebrow">{horarios.carrera}</p>
-        <h1>Organizador de horarios</h1>
-        <p>Selecciona un grupo por materia para preparar tu horario.</p>
-        {/* TEMPORAL: se reemplaza en la tarea 12 */}
-        <WeeklyGrid
-          bloques={bloquesPrueba}
-          rangoMin={525}
-          rangoMax={1245}
+    <div className="app-shell">
+      <header className="app-header">
+        <h1>Organizador de horarios · Ciencias Políticas UMSS</h1>
+        <button
+          className="app-header__clear"
+          type="button"
+          onClick={limpiarSeleccion}
+        >
+          Limpiar selección
+        </button>
+      </header>
+      <div className="app-layout">
+        <YearSidebar
+          materias={horarios.materias}
+          seleccion={seleccion}
+          coloresPorMateria={coloresPorMateria}
+          gruposEnChoque={resultado.gruposEnChoque}
+          onSeleccionar={onSeleccionar}
         />
-      </main>
+        <main className="app-main">
+          {materiasConChoque.length > 0 && (
+            <section
+              className="app-conflict-warning"
+              aria-live="polite"
+              aria-label="Aviso de choques de horario"
+            >
+              <strong>Hay choques de horario entre:</strong>
+              <ul>
+                {materiasConChoque.map((materia) => (
+                  <li key={materia}>{materia}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+          <WeeklyGrid
+            bloques={resultado.bloques}
+            rangoMin={resultado.rangoMin}
+            rangoMax={resultado.rangoMax}
+          />
+        </main>
+      </div>
     </div>
   )
 }

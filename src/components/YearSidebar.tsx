@@ -5,6 +5,7 @@ interface YearSidebarProps {
   materias: Materia[]
   seleccion: Record<string, string>
   coloresPorMateria: Record<string, number>
+  gruposEnChoque: string[]
   onSeleccionar: (materiaId: string, grupoId: string | null) => void
 }
 
@@ -22,6 +23,7 @@ function YearSidebar({
   materias,
   seleccion,
   coloresPorMateria,
+  gruposEnChoque,
   onSeleccionar,
 }: YearSidebarProps) {
   const materiasPorAnio = new Map<number, Materia[]>()
@@ -97,6 +99,12 @@ function YearSidebar({
                                 <span className="year-sidebar__group-title">
                                   Grupo {grupo.numero} · {grupo.docente}
                                 </span>
+                                {estaSeleccionado &&
+                                  gruposEnChoque.includes(grupo.id) && (
+                                    <span className="year-sidebar__conflict-indicator">
+                                      Choque
+                                    </span>
+                                  )}
                                 <span className="year-sidebar__sessions">
                                   {sesiones}
                                 </span>
