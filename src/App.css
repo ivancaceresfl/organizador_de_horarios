@@ -143,6 +143,129 @@
   color: var(--color-azul);
 }
 
+.weekly-grid {
+  min-width: 0;
+  margin-top: 2rem;
+}
+
+.weekly-grid__scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  background: var(--color-fondo);
+}
+
+.weekly-grid__header,
+.weekly-grid__body {
+  display: grid;
+  grid-template-columns: 4.5rem repeat(6, minmax(9rem, 1fr));
+  min-width: 58.5rem;
+}
+
+.weekly-grid__header {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  background: var(--color-superficie);
+}
+
+.weekly-grid__corner,
+.weekly-grid__day-heading {
+  padding: 0.7rem 0.5rem;
+  border-right: 1px solid var(--color-borde);
+  border-bottom: 1px solid var(--color-borde);
+  color: var(--color-azul);
+  font-weight: 700;
+  text-align: center;
+}
+
+.weekly-grid__day-heading:last-child {
+  border-right: 0;
+}
+
+.weekly-grid__body {
+  position: relative;
+  min-height: 6rem;
+}
+
+.weekly-grid__body--empty {
+  background: var(--color-fondo);
+}
+
+.weekly-grid__hour-axis,
+.weekly-grid__day-column {
+  position: relative;
+  min-width: 0;
+  border-right: 1px solid var(--color-borde);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    var(--color-borde) 0,
+    var(--color-borde) 1px,
+    transparent 1px,
+    transparent 120px
+  );
+}
+
+.weekly-grid__hour-axis {
+  z-index: 1;
+}
+
+.weekly-grid__day-column:last-of-type {
+  border-right: 0;
+}
+
+.weekly-grid__hour-label {
+  position: absolute;
+  right: 0.35rem;
+  transform: translateY(-50%);
+  color: var(--color-texto-secundario);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.weekly-grid__block {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  overflow: hidden;
+  padding: 0.35rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.35rem;
+  font-size: 0.78rem;
+  line-height: 1.25;
+}
+
+.weekly-grid__block--conflict {
+  z-index: 2;
+  border: 3px solid var(--color-choque);
+}
+
+.weekly-grid__block-title,
+.weekly-grid__block-detail {
+  overflow-wrap: anywhere;
+}
+
+.weekly-grid__conflict-label {
+  color: var(--color-choque);
+  font-weight: 700;
+}
+
+.weekly-grid__empty-message {
+  position: absolute;
+  inset: 0 0 0 4.5rem;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 1rem;
+  color: var(--color-texto-secundario);
+  text-align: center;
+  pointer-events: none;
+}
+
 @media (max-width: 700px) {
   .app-preview {
     grid-template-columns: minmax(0, 1fr);
@@ -157,5 +280,13 @@
 
   .app-preview__main {
     padding: 1.25rem 1rem;
+  }
+
+  .weekly-grid {
+    margin-inline: -1rem;
+  }
+
+  .weekly-grid__scroll {
+    border-radius: 0;
   }
 }
