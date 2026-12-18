@@ -1,0 +1,451 @@
+{
+  "carrera": "Ciencias Políticas",
+  "actualizado": "2026-12-17",
+  "materias": [
+    {
+      "id": "cp101",
+      "nombre": "Introducción a las Ciencias Políticas",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp101-g1",
+          "numero": 1,
+          "docente": "Dr. Mario Vargas",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "07:00", "fin": "08:30", "aula": "A-101" },
+            { "dia": "jueves", "inicio": "07:00", "fin": "08:30", "aula": "A-101" }
+          ]
+        },
+        {
+          "id": "cp101-g2",
+          "numero": 2,
+          "docente": "Dra. Elena Quispe",
+          "sesiones": [
+            { "dia": "martes", "inicio": "08:45", "fin": "10:15", "aula": "A-102" },
+            { "dia": "viernes", "inicio": "08:45", "fin": "10:15", "aula": "A-102" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp102",
+      "nombre": "Teoría Política I",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp102-g1",
+          "numero": 1,
+          "docente": "Lic. Andrés Calderón",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "08:45", "fin": "10:15", "aula": "B-201" },
+            { "dia": "miercoles", "inicio": "08:45", "fin": "10:15", "aula": "B-201" }
+          ]
+        },
+        {
+          "id": "cp102-g2",
+          "numero": 2,
+          "docente": "MSc. Lucía Arce",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "08:00", "fin": "09:30", "aula": "B-203" },
+            { "dia": "miercoles", "inicio": "14:00", "fin": "15:30", "aula": "B-203" }
+          ]
+        },
+        {
+          "id": "cp102-g3",
+          "numero": 3,
+          "docente": "Dr. Fernando Guzmán",
+          "sesiones": [
+            { "dia": "sabado", "inicio": "07:00", "fin": "08:30", "aula": "A-205" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp103",
+      "nombre": "Historia Política Boliviana",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp103-g1",
+          "numero": 1,
+          "docente": "Lic. Sofía Maldonado",
+          "sesiones": [
+            { "dia": "martes", "inicio": "14:00", "fin": "15:30", "aula": "C-101" },
+            { "dia": "jueves", "inicio": "14:00", "fin": "15:30", "aula": "C-101" }
+          ]
+        },
+        {
+          "id": "cp103-g2",
+          "numero": 2,
+          "docente": "MSc. Diego Rojas",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "08:30", "fin": "10:00", "aula": "C-103" },
+            { "dia": "viernes", "inicio": "18:30", "fin": "20:00", "aula": "C-103" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp104",
+      "nombre": "Derecho Constitucional",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp104-g1",
+          "numero": 1,
+          "docente": "Dra. Patricia Salinas",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "18:30", "fin": "20:00", "aula": "D-102" },
+            { "dia": "viernes", "inicio": "18:30", "fin": "20:00", "aula": "D-102" }
+          ]
+        },
+        {
+          "id": "cp104-g2",
+          "numero": 2,
+          "docente": "Dr. Samuel Terceros",
+          "sesiones": [
+            { "dia": "jueves", "inicio": "19:15", "fin": "20:45", "aula": "D-104" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp201",
+      "nombre": "Metodología de la Investigación",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp201-g1",
+          "numero": 1,
+          "docente": "Dra. Gabriela Méndez",
+          "sesiones": [
+            { "dia": "martes", "inicio": "08:45", "fin": "10:15", "aula": "A-301" },
+            { "dia": "jueves", "inicio": "08:45", "fin": "10:15", "aula": "A-301" }
+          ]
+        },
+        {
+          "id": "cp201-g2",
+          "numero": 2,
+          "docente": "Lic. Rodrigo Flores",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "14:00", "fin": "15:30", "aula": "A-304" },
+            { "dia": "miercoles", "inicio": "14:00", "fin": "15:30", "aula": "A-304" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp202",
+      "nombre": "Economía Política",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp202-g1",
+          "numero": 1,
+          "docente": "MSc. Carla Torrico",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "10:30", "fin": "12:00", "aula": "B-302" },
+            { "dia": "jueves", "inicio": "10:30", "fin": "12:00", "aula": "B-302" }
+          ]
+        },
+        {
+          "id": "cp202-g2",
+          "numero": 2,
+          "docente": "Dr. Javier Antezana",
+          "sesiones": [
+            { "dia": "martes", "inicio": "19:15", "fin": "20:45", "aula": "B-305" },
+            { "dia": "viernes", "inicio": "19:15", "fin": "20:45", "aula": "B-305" }
+          ]
+        },
+        {
+          "id": "cp202-g3",
+          "numero": 3,
+          "docente": "Lic. Pamela Orozco",
+          "sesiones": [
+            { "dia": "sabado", "inicio": "08:45", "fin": "10:15", "aula": "B-307" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp203",
+      "nombre": "Instituciones Políticas Comparadas",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp203-g1",
+          "numero": 1,
+          "docente": "Dr. Nicolás Paz",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "07:00", "fin": "08:30", "aula": "C-301" },
+            { "dia": "viernes", "inicio": "07:00", "fin": "08:30", "aula": "C-301" }
+          ]
+        },
+        {
+          "id": "cp203-g2",
+          "numero": 2,
+          "docente": "Dra. Valeria Paredes",
+          "sesiones": [
+            { "dia": "martes", "inicio": "18:30", "fin": "20:00", "aula": "C-304" },
+            { "dia": "jueves", "inicio": "18:30", "fin": "20:00", "aula": "C-304" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp204",
+      "nombre": "Sociología Política",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp204-g1",
+          "numero": 1,
+          "docente": "Lic. Héctor Liendo",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "18:30", "fin": "20:00", "aula": "D-301" },
+            { "dia": "miercoles", "inicio": "18:30", "fin": "20:00", "aula": "D-301" }
+          ]
+        },
+        {
+          "id": "cp204-g2",
+          "numero": 2,
+          "docente": "MSc. Raquel Suárez",
+          "sesiones": [
+            { "dia": "sabado", "inicio": "10:30", "fin": "12:00", "aula": "D-305" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp301",
+      "nombre": "Políticas Públicas",
+      "anio": 3,
+      "grupos": [
+        {
+          "id": "cp301-g1",
+          "numero": 1,
+          "docente": "Dra. Alejandra Cortez",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "08:45", "fin": "10:15", "aula": "A-401" },
+            { "dia": "jueves", "inicio": "14:00", "fin": "15:30", "aula": "A-401" }
+          ]
+        },
+        {
+          "id": "cp301-g2",
+          "numero": 2,
+          "docente": "MSc. Esteban Quiroga",
+          "sesiones": [
+            { "dia": "martes", "inicio": "14:00", "fin": "15:30", "aula": "A-405" },
+            { "dia": "viernes", "inicio": "14:00", "fin": "15:30", "aula": "A-405" }
+          ]
+        },
+        {
+          "id": "cp301-g3",
+          "numero": 3,
+          "docente": "Lic. Mónica Zurita",
+          "sesiones": [
+            { "dia": "sabado", "inicio": "14:00", "fin": "15:30", "aula": "A-407" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp302",
+      "nombre": "Relaciones Internacionales",
+      "anio": 3,
+      "grupos": [
+        {
+          "id": "cp302-g1",
+          "numero": 1,
+          "docente": "Dr. Sebastián Prada",
+          "sesiones": [
+            { "dia": "martes", "inicio": "07:00", "fin": "08:30", "aula": "B-401" },
+            { "dia": "jueves", "inicio": "07:00", "fin": "08:30", "aula": "B-401" }
+          ]
+        },
+        {
+          "id": "cp302-g2",
+          "numero": 2,
+          "docente": "Dra. Natalia Céspedes",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "19:15", "fin": "20:45", "aula": "B-404" },
+            { "dia": "viernes", "inicio": "19:15", "fin": "20:45", "aula": "B-404" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp303",
+      "nombre": "Partidos y Sistemas Electorales",
+      "anio": 3,
+      "grupos": [
+        {
+          "id": "cp303-g1",
+          "numero": 1,
+          "docente": "Lic. Mauricio Molina",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "14:00", "fin": "15:30", "aula": "C-401" },
+            { "dia": "viernes", "inicio": "14:00", "fin": "15:30", "aula": "C-401" }
+          ]
+        },
+        {
+          "id": "cp303-g2",
+          "numero": 2,
+          "docente": "MSc. Jimena Herrera",
+          "sesiones": [
+            { "dia": "jueves", "inicio": "19:15", "fin": "20:45", "aula": "C-405" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp304",
+      "nombre": "Administración Pública",
+      "anio": 3,
+      "grupos": [
+        {
+          "id": "cp304-g1",
+          "numero": 1,
+          "docente": "Dr. Gonzalo Valdez",
+          "sesiones": [
+            { "dia": "martes", "inicio": "10:30", "fin": "12:00", "aula": "D-401" },
+            { "dia": "jueves", "inicio": "10:30", "fin": "12:00", "aula": "D-401" }
+          ]
+        },
+        {
+          "id": "cp304-g2",
+          "numero": 2,
+          "docente": "Lic. Andrea Camacho",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "08:45", "fin": "10:15", "aula": "D-404" },
+            { "dia": "sabado", "inicio": "08:45", "fin": "10:15", "aula": "D-404" }
+          ]
+        },
+        {
+          "id": "cp304-g3",
+          "numero": 3,
+          "docente": "Dra. Isabel Mercado",
+          "sesiones": [
+            { "dia": "viernes", "inicio": "18:30", "fin": "20:00", "aula": "D-407" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp401",
+      "nombre": "Gobernanza y Desarrollo",
+      "anio": 4,
+      "grupos": [
+        {
+          "id": "cp401-g1",
+          "numero": 1,
+          "docente": "Dr. Pablo Aguilar",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "07:00", "fin": "08:30", "aula": "A-501" },
+            { "dia": "miercoles", "inicio": "07:00", "fin": "08:30", "aula": "A-501" }
+          ]
+        },
+        {
+          "id": "cp401-g2",
+          "numero": 2,
+          "docente": "MSc. Verónica León",
+          "sesiones": [
+            { "dia": "martes", "inicio": "19:15", "fin": "20:45", "aula": "A-504" },
+            { "dia": "jueves", "inicio": "19:15", "fin": "20:45", "aula": "A-504" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp402",
+      "nombre": "Diplomacia y Política Exterior",
+      "anio": 4,
+      "grupos": [
+        {
+          "id": "cp402-g1",
+          "numero": 1,
+          "docente": "Dra. Carolina Soria",
+          "sesiones": [
+            { "dia": "martes", "inicio": "14:00", "fin": "15:30", "aula": "B-501" },
+            { "dia": "jueves", "inicio": "14:00", "fin": "15:30", "aula": "B-501" }
+          ]
+        },
+        {
+          "id": "cp402-g2",
+          "numero": 2,
+          "docente": "Lic. Martín Escalante",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "18:30", "fin": "20:00", "aula": "B-504" },
+            { "dia": "viernes", "inicio": "18:30", "fin": "20:00", "aula": "B-504" }
+          ]
+        },
+        {
+          "id": "cp402-g3",
+          "numero": 3,
+          "docente": "MSc. Renata Iriarte",
+          "sesiones": [
+            { "dia": "sabado", "inicio": "14:00", "fin": "15:30", "aula": "B-507" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp403",
+      "nombre": "Seminario de Investigación",
+      "anio": 4,
+      "grupos": [
+        {
+          "id": "cp403-g1",
+          "numero": 1,
+          "docente": "Dra. Lorena Vaca",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "10:30", "fin": "12:00", "aula": "C-501" },
+            { "dia": "viernes", "inicio": "10:30", "fin": "12:00", "aula": "C-501" }
+          ]
+        },
+        {
+          "id": "cp403-g2",
+          "numero": 2,
+          "docente": "Dr. Ricardo Nava",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "08:30", "fin": "10:00", "aula": "C-504" },
+            { "dia": "jueves", "inicio": "18:30", "fin": "20:00", "aula": "C-504" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp404",
+      "nombre": "Proyecto de Grado",
+      "anio": 4,
+      "grupos": [
+        {
+          "id": "cp404-g1",
+          "numero": 1,
+          "docente": "Dra. Cecilia Balderrama",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "14:00", "fin": "15:30", "aula": "D-501" },
+            { "dia": "sabado", "inicio": "07:00", "fin": "08:30", "aula": "D-501" }
+          ]
+        },
+        {
+          "id": "cp404-g2",
+          "numero": 2,
+          "docente": "Lic. Omar Velasco",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "19:15", "fin": "20:45", "aula": "D-504" },
+            { "dia": "jueves", "inicio": "08:45", "fin": "10:15", "aula": "D-504" }
+          ]
+        },
+        {
+          "id": "cp404-g3",
+          "numero": 3,
+          "docente": "MSc. Inés Ribera",
+          "sesiones": [
+            { "dia": "martes", "inicio": "14:30", "fin": "16:00", "aula": "D-507" }
+          ]
+        }
+      ]
+    }
+  ]
+}
