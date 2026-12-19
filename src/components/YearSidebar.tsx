@@ -79,7 +79,7 @@ function YearSidebar({
                           const sesiones = grupo.sesiones
                             .map(
                               (sesion) =>
-                                `${diasCortos[sesion.dia]} ${sesion.inicio}-${sesion.fin}`,
+                                `${diasCortos[sesion.dia]} ${sesion.inicio}-${sesion.fin}${sesion.aula ? ` · ${sesion.aula}` : ''}`,
                             )
                             .join(', ')
 
