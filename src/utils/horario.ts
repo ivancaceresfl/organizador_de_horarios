@@ -7,6 +7,7 @@ export interface BloqueHorario {
   id: string
   titulo: string
   detalle: string
+  aula?: string
   dia: Dia
   inicioMin: number
   finMin: number
@@ -55,6 +56,7 @@ export function construirHorario(
         id: `${grupo.id}-${indiceSesion}`,
         titulo: materia.nombre,
         detalle: `Grupo ${grupo.numero} · ${grupo.docente}`,
+        ...(sesion.aula !== undefined ? { aula: sesion.aula } : {}),
         dia: sesion.dia,
         inicioMin: horaAMinutos(sesion.inicio),
         finMin: horaAMinutos(sesion.fin),

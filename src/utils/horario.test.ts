@@ -70,6 +70,27 @@ describe('construirHorario', () => {
     })
   })
 
+  it('copia el aula al bloque sin incluirla en el detalle', () => {
+    const materia = crearMateria('aula', 'Materia con aula', [
+      { dia: 'lunes', inicio: '08:00', fin: '09:00', aula: 'Aula 12' },
+    ])
+
+    const resultado = construirHorario([materia], { aula: 'aula-g1' }, {})
+
+    expect(resultado.bloques[0].aula).toBe('Aula 12')
+    expect(resultado.bloques[0].detalle).not.toContain('Aula 12')
+  })
+
+  it('deja aula undefined en el bloque cuando la sesión no tiene aula', () => {
+    const materia = crearMateria('sin-aula', 'Materia sin aula', [
+      { dia: 'lunes', inicio: '08:00', fin: '09:00' },
+    ])
+
+    const resultado = construirHorario([materia], { 'sin-aula': 'sin-aula-g1' }, {})
+
+    expect(resultado.bloques[0].aula).toBeUndefined()
+  })
+
   it('marca los grupos cp101-g1 y cp102-g2 en conflicto en los datos reales', () => {
     const resultado = construirHorario(
       horarios.materias,
