@@ -18,9 +18,10 @@ interface WeeklyGridProps {
   bloques: BloqueGrilla[]
   rangoMin: number | null
   rangoMax: number | null
+  dias?: Dia[]
 }
 
-const dias: Array<{ id: Dia; nombre: string }> = [
+const diasSemana: Array<{ id: Dia; nombre: string }> = [
   { id: 'lunes', nombre: 'Lunes' },
   { id: 'martes', nombre: 'Martes' },
   { id: 'miercoles', nombre: 'Miércoles' },
@@ -114,8 +115,14 @@ function posicionarBloques(
   })
 }
 
-function WeeklyGrid({ bloques, rangoMin, rangoMax }: WeeklyGridProps) {
+function WeeklyGrid({
+  bloques,
+  rangoMin,
+  rangoMax,
+  dias: diasVisibles = diasSemana.map(({ id }) => id),
+}: WeeklyGridProps) {
   const encabezadoRef = useRef<HTMLDivElement>(null)
+  const esquinaRef = useRef<HTMLDivElement>(null)
   const desplazamientoRef = useRef<HTMLDivElement>(null)
   const estaVacia = bloques.length === 0 || rangoMin === null || rangoMax === null
   const rangoInicio = estaVacia || rangoMin === null ? 0 : rangoMin
@@ -142,28 +149,44 @@ function WeeklyGrid({ bloques, rangoMin, rangoMax }: WeeklyGridProps) {
 
   const sincronizarDesplazamiento = () => {
     if (encabezadoRef.current && desplazamientoRef.current) {
+      const scrollLeft = desplazamientoRef.current.scrollLeft
       encabezadoRef.current.style.transform =
-        `translateX(-${desplazamientoRef.current.scrollLeft}px)`
+        `translateX(-${scrollLeft}px)`
+      if (esquinaRef.current) {
+        esquinaRef.current.style.transform = `translateX(${scrollLeft}px)`
+      }
     }
   }
 
   return (
-    <section className="weekly-grid" aria-label="Horario semanal">
+    <section
+      className={`weekly-grid${diasVisibles.length === 1 ? ' weekly-grid--single-day' : ''}`}
+      aria-label="Horario semanal"
+    >
       <div className="weekly-grid__frame">
         <div className="weekly-grid__header-viewport">
           <div className="weekly-grid__header" role="row" ref={encabezadoRef}>
-            <div className="weekly-grid__corner" role="columnheader">
+            <div
+              className="weekly-grid__corner"
+              role="columnheader"
+              ref={esquinaRef}
+            >
               Hora
             </div>
-            {dias.map((dia) => (
-              <div
-                className="weekly-grid__day-heading"
-                key={dia.id}
-                role="columnheader"
-              >
-                {dia.nombre}
-              </div>
-            ))}
+            {diasVisibles.map((diaId) => {
+              const dia = diasSemana.find((item) => item.id === diaId)
+              if (!dia) return null
+
+              return (
+                <div
+                  className="weekly-grid__day-heading"
+                  key={dia.id}
+                  role="columnheader"
+                >
+                  {dia.nombre}
+                </div>
+              )
+            })}
           </div>
         </div>
         <div
@@ -195,7 +218,10 @@ function WeeklyGrid({ bloques, rangoMin, rangoMax }: WeeklyGridProps) {
                 </span>
               ))}
             </div>
-            {dias.map((dia) => {
+            {diasVisibles.map((diaId) => {
+              const dia = diasSemana.find((item) => item.id === diaId)
+              if (!dia) return null
+
               const bloquesDelDia = estaVacia
                 ? []
                 : bloques.filter((bloque) => bloque.dia === dia.id)
