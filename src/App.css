@@ -440,11 +440,14 @@
   position: absolute;
   top: 0;
   left: -99999px;
+  pointer-events: none;
+}
+
+.printable-schedule__content {
   width: 1123px;
   padding: 24px;
   color: var(--color-azul);
   background: var(--color-blanco);
-  pointer-events: none;
 }
 
 .printable-schedule__header {
@@ -472,23 +475,36 @@
   font-size: 12px;
 }
 
-.printable-schedule .weekly-grid {
+.printable-schedule__content .weekly-grid {
   margin-top: 16px;
 }
 
-.printable-schedule .weekly-grid__header-viewport {
+.printable-schedule__content .weekly-grid__header-viewport {
   position: static;
   top: auto;
   overflow: visible;
 }
 
-.printable-schedule .weekly-grid__scroll {
+.printable-schedule__content .weekly-grid__scroll {
   max-width: none;
   overflow: visible;
 }
 
-.printable-schedule .weekly-grid__header,
-.printable-schedule .weekly-grid__body {
+.printable-schedule__content .weekly-grid__header,
+.printable-schedule__content .weekly-grid__body {
   width: 100%;
   min-width: 0;
+}
+
+.printable-schedule__content .weekly-grid__block-title {
+  font-size: 13px;
+}
+
+.printable-schedule__content .weekly-grid__block-detail,
+.printable-schedule__content .weekly-grid__block-room {
+  font-size: 12px;
+}
+
+.printable-schedule__content .weekly-grid__hour-label {
+  font-size: 12px;
 }

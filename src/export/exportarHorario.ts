@@ -1,14 +1,37 @@
 async function prepararCaptura(
   nodo: HTMLElement,
-  toPng: (nodo: HTMLElement, opciones: { pixelRatio: number; backgroundColor: string }) => Promise<string>,
+  toPng: (
+    nodo: HTMLElement,
+    opciones: {
+      width: number
+      height: number
+      cacheBust: boolean
+      pixelRatio: number
+      backgroundColor: string
+    },
+  ) => Promise<string>,
 ): Promise<string> {
   await document.fonts.ready
 
   const backgroundColor = getComputedStyle(document.documentElement)
     .getPropertyValue('--color-blanco')
     .trim()
+  const width = nodo.offsetWidth
+  const height = nodo.scrollHeight
+  const pixelRatio = Math.max(
+    2,
+    Math.min(3, Math.sqrt(12_000_000 / (width * height))),
+  )
+  const opciones = {
+    width,
+    height,
+    cacheBust: true,
+    pixelRatio,
+    backgroundColor,
+  }
 
-  return toPng(nodo, { pixelRatio: 2, backgroundColor })
+  await toPng(nodo, opciones)
+  return toPng(nodo, opciones)
 }
 
 function descargarArchivo(contenido: string, nombreArchivo: string): void {
@@ -39,16 +62,21 @@ export async function exportarPDF(
     import('jspdf'),
   ])
   const imagen = await prepararCaptura(nodo, toPng)
-  const documento = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' })
+  const documento = new jsPDF({
+    orientation: 'landscape',
+    unit: 'mm',
+    format: 'a4',
+    compress: true,
+  })
   const margen = 10
   const anchoDisponible = documento.internal.pageSize.getWidth() - margen * 2
   const altoDisponible = documento.internal.pageSize.getHeight() - margen * 2
   const escala = Math.min(
     anchoDisponible / nodo.offsetWidth,
-    altoDisponible / nodo.offsetHeight,
+    altoDisponible / nodo.scrollHeight,
   )
   const anchoImagen = nodo.offsetWidth * escala
-  const altoImagen = nodo.offsetHeight * escala
+  const altoImagen = nodo.scrollHeight * escala
 
   documento.addImage(
     imagen,
