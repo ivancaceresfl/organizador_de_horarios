@@ -1,13 +1,16 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { horarios } from './data/index'
 import YearSidebar from './components/YearSidebar'
 import WeeklyGrid from './components/WeeklyGrid'
+import BotonesExportar from './components/BotonesExportar'
+import HorarioImprimible from './components/HorarioImprimible'
 import { actualizarColores, construirHorario } from './utils/horario'
 import './App.css'
 
 function App() {
   const [seleccion, setSeleccion] = useState<Record<string, string>>({})
   const [colores, setColores] = useState<Record<string, number>>({})
+  const horarioImprimibleRef = useRef<HTMLDivElement>(null)
 
   const resultado = useMemo(
     () => construirHorario(horarios.materias, seleccion, colores),
@@ -56,13 +59,6 @@ function App() {
     <div className="app-shell">
       <header className="app-header">
         <h1>Organizador de horarios · Ciencias Políticas UMSS</h1>
-        <button
-          className="app-header__clear"
-          type="button"
-          onClick={limpiarSeleccion}
-        >
-          Limpiar selección
-        </button>
       </header>
       <div className="app-layout">
         <YearSidebar
@@ -73,6 +69,19 @@ function App() {
           onSeleccionar={onSeleccionar}
         />
         <main className="app-main">
+          <div className="app-main__actions">
+            <button
+              className="app-actions__clear"
+              type="button"
+              onClick={limpiarSeleccion}
+            >
+              Limpiar selección
+            </button>
+            <BotonesExportar
+              nodoRef={horarioImprimibleRef}
+              deshabilitado={resultado.bloques.length === 0}
+            />
+          </div>
           {materiasConChoque.length > 0 && (
             <section
               className="app-conflict-warning"
@@ -94,6 +103,12 @@ function App() {
           />
         </main>
       </div>
+      <HorarioImprimible
+        ref={horarioImprimibleRef}
+        bloques={resultado.bloques}
+        rangoMin={resultado.rangoMin}
+        rangoMax={resultado.rangoMax}
+      />
     </div>
   )
 }
