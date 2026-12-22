@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest'
 import type { Grupo, Sesion } from '../types'
-import { horarios } from '../data'
 import {
   encontrarChoques,
   gruposEnChoque,
@@ -171,12 +170,27 @@ describe('encontrarChoques', () => {
     ])
   })
 
-  it('encuentra los pares solicitados en los horarios reales', () => {
-    const grupos = horarios.materias.flatMap((materia) => materia.grupos)
-    const choques = encontrarChoques(grupos)
+  it('detecta traslapes locales y no marca el borde exacto', () => {
+    const grupoTraslapadoA = crearGrupo('traslapado-a', [
+      crearSesion('lunes', '08:00', '09:00'),
+    ])
+    const grupoTraslapadoB = crearGrupo('traslapado-b', [
+      crearSesion('lunes', '08:30', '09:30'),
+    ])
+    const grupoBordeA = crearGrupo('borde-a', [
+      crearSesion('martes', '08:00', '08:30'),
+    ])
+    const grupoBordeB = crearGrupo('borde-b', [
+      crearSesion('martes', '08:30', '09:00'),
+    ])
+    const choques = encontrarChoques([
+      grupoTraslapadoA,
+      grupoTraslapadoB,
+      grupoBordeA,
+      grupoBordeB,
+    ])
 
-    expect(contienePar(choques, 'cp101-g1', 'cp102-g2')).toBe(true)
-    expect(contienePar(choques, 'cp103-g1', 'cp301-g2')).toBe(true)
-    expect(contienePar(choques, 'cp101-g1', 'cp103-g2')).toBe(false)
+    expect(contienePar(choques, 'traslapado-a', 'traslapado-b')).toBe(true)
+    expect(contienePar(choques, 'borde-a', 'borde-b')).toBe(false)
   })
 })

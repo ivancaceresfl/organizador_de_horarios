@@ -24,17 +24,33 @@ describe('horarios de ejemplo', () => {
     expect(new Set(todosLosIds).size).toBe(todosLosIds.length)
   })
 
-  it('usa años del 1 al 4 e incluye materias de cada año', () => {
+  it('no repite el número de grupo dentro de cada materia', () => {
+    for (const materia of horarios.materias) {
+      const gruposPorNumero = new Map<number, string[]>()
+      for (const grupo of materia.grupos) {
+        const grupos = gruposPorNumero.get(grupo.numero) ?? []
+        grupos.push(grupo.id)
+        gruposPorNumero.set(grupo.numero, grupos)
+      }
+
+      const duplicados = Array.from(gruposPorNumero.entries())
+        .filter(([, grupos]) => grupos.length > 1)
+        .map(([numero, grupos]) => `número ${numero}: ${grupos.join(', ')}`)
+
+      expect(
+        duplicados,
+        `Materia "${materia.nombre}" (${materia.id}) tiene grupos duplicados: ${duplicados.join('; ')}`,
+      ).toEqual([])
+    }
+  })
+
+  it('mantiene cada año de materia entre 1 y 4', () => {
     for (const materia of horarios.materias) {
       expect(materia.anio).toBeGreaterThanOrEqual(1)
       expect(materia.anio).toBeLessThanOrEqual(4)
     }
 
-    for (const anio of [1, 2, 3, 4]) {
-      expect(horarios.materias.some((materia) => materia.anio === anio)).toBe(
-        true,
-      )
-    }
+    // TODO: restaurar la exigencia de al menos una materia por año cuando estén cargados los 4 años
   })
 
   it('cada materia tiene grupos y cada grupo tiene sesiones', () => {

@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest'
-import { horarios } from '../data'
 import type { Materia, Sesion } from '../types'
 import { actualizarColores, construirHorario } from './horario'
 
@@ -25,7 +24,7 @@ function crearMateria(
 
 describe('construirHorario', () => {
   it('devuelve un horario vacío cuando no hay selección', () => {
-    expect(construirHorario(horarios.materias, {}, {})).toEqual({
+    expect(construirHorario([], {}, {})).toEqual({
       bloques: [],
       rangoMin: null,
       rangoMax: null,
@@ -91,25 +90,40 @@ describe('construirHorario', () => {
     expect(resultado.bloques[0].aula).toBeUndefined()
   })
 
-  it('marca los grupos cp101-g1 y cp102-g2 en conflicto en los datos reales', () => {
+  it('marca en choque dos grupos locales que se traslapan', () => {
+    const materiaA = crearMateria('traslapado-a', 'Materia A', [
+      { dia: 'lunes', inicio: '08:00', fin: '09:00' },
+    ])
+    const materiaB = crearMateria('traslapado-b', 'Materia B', [
+      { dia: 'lunes', inicio: '08:30', fin: '09:30' },
+    ])
     const resultado = construirHorario(
-      horarios.materias,
-      { cp101: 'cp101-g1', cp102: 'cp102-g2' },
+      [materiaA, materiaB],
+      {
+        'traslapado-a': 'traslapado-a-g1',
+        'traslapado-b': 'traslapado-b-g1',
+      },
       {},
     )
 
     expect(resultado.gruposEnChoque).toEqual(
-      expect.arrayContaining(['cp101-g1', 'cp102-g2']),
+      expect.arrayContaining(['traslapado-a-g1', 'traslapado-b-g1']),
     )
     expect(resultado.gruposEnChoque).toHaveLength(2)
-    expect(resultado.bloques).toHaveLength(4)
+    expect(resultado.bloques).toHaveLength(2)
     expect(resultado.bloques.every((bloque) => bloque.enChoque)).toBe(true)
   })
 
-  it('no marca como choque el borde exacto entre cp101-g1 y cp103-g2', () => {
+  it('no marca grupos locales si uno termina y otro empieza a las 08:30', () => {
+    const materiaA = crearMateria('borde-a', 'Materia A', [
+      { dia: 'lunes', inicio: '08:00', fin: '08:30' },
+    ])
+    const materiaB = crearMateria('borde-b', 'Materia B', [
+      { dia: 'lunes', inicio: '08:30', fin: '09:30' },
+    ])
     const resultado = construirHorario(
-      horarios.materias,
-      { cp101: 'cp101-g1', cp103: 'cp103-g2' },
+      [materiaA, materiaB],
+      { 'borde-a': 'borde-a-g1', 'borde-b': 'borde-b-g1' },
       {},
     )
 
