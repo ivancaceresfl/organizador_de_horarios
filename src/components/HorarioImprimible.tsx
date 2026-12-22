@@ -27,7 +27,7 @@ function HorarioImprimible({
           rangoMax={rangoMax}
         />
         <footer className="printable-schedule__footer">
-          Horario de referencia. Verifica los datos con la facultad.
+          Horarios actualizados según la oferta académica de la carrera de Ciencias Políticas UMSS.
         </footer>
       </div>
     </div>

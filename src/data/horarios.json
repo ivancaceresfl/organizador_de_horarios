@@ -4,7 +4,7 @@
   "materias": [
     {
       "id": "cp101",
-      "nombre": "Introducción a las Relacions Internacionales",
+      "nombre": "Introducción a las Relaciones Internacionales",
       "anio": 1,
       "grupos": [
         {
@@ -67,12 +67,12 @@
       ]
     },
     {
-      "id": "cp201",
+      "id": "cp105",
       "nombre": "Formación Política Social Boliviana",
       "anio": 1,
       "grupos": [
         {
-          "id": "cp201-g1",
+          "id": "cp105-g1",
           "numero": 1,
           "docente": "Dr. Cesar Soto",
           "sesiones": [
@@ -83,12 +83,12 @@
       ]
     },
     {
-      "id": "cp202",
+      "id": "cp106",
       "nombre": "Tecnicas de Estudio",
       "anio": 1,
       "grupos": [
         {
-          "id": "cp202-g1",
+          "id": "cp106-g1",
           "numero": 1,
           "docente": "Dr. Ronald Bernabe",
           "sesiones": [
@@ -99,12 +99,12 @@
       ]
     },
     {
-      "id": "cp203",
+      "id": "cp107",
       "nombre": "Teorias del Estado",
       "anio": 1,
       "grupos": [
         {
-          "id": "cp203-g1",
+          "id": "cp107-g1",
           "numero": 1,
           "docente": "Dr. Ricardo Ondarza",
           "sesiones": [
@@ -115,12 +115,46 @@
       ]
     },
     {
-      "id": "cp204",
+      "id": "cp108",
       "nombre": "Economía Política",
       "anio": 1,
       "grupos": [
         {
-          "id": "cp204-g1",
+          "id": "cp108-g1",
+          "numero": 1,
+          "docente": "Mgr. Fernando Viscarra",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "09:30", "fin": "11:00", "aula": "TP2" },
+            { "dia": "sabado", "inicio": "08:00", "fin": "09:30", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+
+
+    {
+      "id": "cp109",
+      "nombre": "Teorias del Estado",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp109-g2",
+          "numero": 2,
+          "docente": "Dr. Ricardo Ondarza",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "17:00", "fin": "18:30", "aula": "TP2" },
+            { "dia": "jueves", "inicio": "17:00", "fin": "18:30", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp109",
+      "nombre": "Economía Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp108-g1",
           "numero": 1,
           "docente": "Mgr. Fernando Viscarra",
           "sesiones": [
@@ -130,5 +164,7 @@
         }
       ]
     }
+
+
   ]
 }
