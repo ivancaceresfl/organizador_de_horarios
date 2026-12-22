@@ -353,7 +353,7 @@
           "docente": "Dr. Willy Waldo",
           "sesiones": [
             { "dia": "miercoles", "inicio": "12:30", "fin": "14:00", "aula": "TP1" },
-            { "dia": "sabado", "inicio": "12:30", "fin": "14:00", "aula": "TP1" }
+            { "dia": "sabado", "inicio": "12:30", "fin": "14:00", "aula": "TP3" }
           ]
         }
       ]
@@ -369,7 +369,7 @@
           "docente": "Mgr. Fernando Viscarra",
           "sesiones": [
             { "dia": "miercoles", "inicio": "15:30", "fin": "17:00", "aula": "TP3" },
-            { "dia": "sabado", "inicio": "09:30", "fin": "11:00", "aula": "TP3" }
+            { "dia": "sabado", "inicio": "09:30", "fin": "11:00", "aula": "TP2" }
           ]
         }
       ]
