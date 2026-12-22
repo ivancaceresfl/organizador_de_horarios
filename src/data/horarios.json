@@ -156,15 +156,517 @@
         {
           "id": "cp110-g2",
           "numero": 2,
-          "docente": "Dr. Waldo Panozo",
+          "docente": "Por Designar",
           "sesiones": [
             { "dia": "lunes", "inicio": "18:30", "fin": "20:00", "aula": "TP2" },
             { "dia": "jueves", "inicio": "18:30", "fin": "20:00", "aula": "TP2" }
           ]
         }
       ]
+    },
+    {
+      "id": "cp111",
+      "nombre": "Introducción a la Ciencia Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp111-g2",
+          "numero": 2,
+          "docente": "Dr. Jorge Pinto",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "20:00", "fin": "21:30", "aula": "TP2" },
+            { "dia": "miercoles", "inicio": "17:00", "fin": "18:30", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp112",
+      "nombre": "Administración y Gestión Pública",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp112-g2",
+          "numero": 2,
+          "docente": "Dr. Carlos Rivas",
+          "sesiones": [
+            { "dia": "martes", "inicio": "17:00", "fin": "18:30", "aula": "TP2" },
+            { "dia": "viernes", "inicio": "17:00", "fin": "18:30", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp113",
+      "nombre": "Introducción a las Relaciones Internacionales",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp113-g2",
+          "numero": 2,
+          "docente": "Dr. Rolando Telleria",
+          "sesiones": [
+            { "dia": "martes", "inicio": "18:30", "fin": "20:00", "aula": "TP2" },
+            { "dia": "viernes", "inicio": "18:30", "fin": "20:00", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp114",
+      "nombre": "Economía Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp114-g2",
+          "numero": 2,
+          "docente": "Dr. Waldo Jimenez",
+          "sesiones": [
+            { "dia": "martes", "inicio": "20:00", "fin": "21:30", "aula": "TP2" },
+            { "dia": "viernes", "inicio": "20:00", "fin": "21:30", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp115",
+      "nombre": "Formación Política Social Boliviana",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp115-g2",
+          "numero": 2,
+          "docente": "Dr. Cesar Soto",
+          "sesiones": [
+            { "dia": "viernes", "inicio": "15:30", "fin": "17:00", "aula": "TP3" },
+            { "dia": "sabado", "inicio": "09:30", "fin": "11:00", "aula": "TP3" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp116",
+      "nombre": "Filosofía Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp116-g2",
+          "numero": 2,
+          "docente": "Por Designar",
+          "sesiones": [
+            { "dia": "sabado", "inicio": "08:00", "fin": "09:30", "aula": "Auditorio" },
+            { "dia": "sabado", "inicio": "14:00", "fin": "15:30", "aula": "Auditorio" }
+          ]
+        }
+      ]
+    },
+
+
+    {
+      "id": "cp117",
+      "nombre": "Formación Política Social Boliviana",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp117-g3",
+          "numero": 3,
+          "docente": "Dr. Cesar Soto",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "14:00", "fin": "15:30", "aula": "TP3" },
+            { "dia": "jueves", "inicio": "14:00", "fin": "15:30", "aula": "TP3" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp118",
+      "nombre": "Administración y Gestión Pública",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp118-g3",
+          "numero": 3,
+          "docente": "Dr. Carlos Rivas",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "15:30", "fin": "17:00", "aula": "TP3" },
+            { "dia": "jueves", "inicio": "15:30", "fin": "17:00", "aula": "TP3" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp119",
+      "nombre": "Filosofía Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp119-g3",
+          "numero": 3,
+          "docente": "Dra. Estremadoiro Rioja",
+          "sesiones": [
+            { "dia": "martes", "inicio": "11:00", "fin": "12:30", "aula": "Virtual" },
+            { "dia": "martes", "inicio": "12:30", "fin": "14:00", "aula": "Virtual" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp120",
+      "nombre": "Introducción a la Ciencia Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp120-g3",
+          "numero": 3,
+          "docente": "Dr. Edgar Flores",
+          "sesiones": [
+            { "dia": "martes", "inicio": "15:30", "fin": "17:00", "aula": "TP2" },
+            { "dia": "viernes", "inicio": "15:30", "fin": "17:00", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp121",
+      "nombre": "Teorias del Estado",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp121-g3",
+          "numero": 3,
+          "docente": "Dr. Jaime Mayorga",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "11:00", "fin": "12:30", "aula": "TP3" },
+            { "dia": "jueves", "inicio": "11:00", "fin": "12:30", "aula": "TP3" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp122",
+      "nombre": "Introducción a las Relaciones Internacionales",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp122-g3",
+          "numero": 3,
+          "docente": "Dr. Willy Waldo",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "12:30", "fin": "14:00", "aula": "TP1" },
+            { "dia": "sabado", "inicio": "12:30", "fin": "14:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp123",
+      "nombre": "Economía Política",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp123-g3",
+          "numero": 3,
+          "docente": "Mgr. Fernando Viscarra",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "15:30", "fin": "17:00", "aula": "TP3" },
+            { "dia": "sabado", "inicio": "09:30", "fin": "11:00", "aula": "TP3" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp124",
+      "nombre": "Tecnicas de Estudio",
+      "anio": 1,
+      "grupos": [
+        {
+          "id": "cp124-g3",
+          "numero": 3,
+          "docente": "Dr. Ronald Bernabe",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "18:30", "fin": "20:00", "aula": "TP2" },
+            { "dia": "sabado", "inicio": "06:30", "fin": "08:00", "aula": "TP4" }
+          ]
+        }
+      ]
+    },
+
+
+    {
+      "id": "cp201",
+      "nombre": "Introducción al Pensamiento Político",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp201-g1",
+          "numero": 1,
+          "docente": "Dr. Juan Marcos",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "06:30", "fin": "08:00", "aula": "TP1" },
+            { "dia": "jueves", "inicio": "06:30", "fin": "08:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp202",
+      "nombre": "Pensamiento Político Latinoamericano",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp202-g1",
+          "numero": 1,
+          "docente": "Dra. Itala de Maman",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "08:00", "fin": "09:30", "aula": "TP1" },
+            { "dia": "jueves", "inicio": "08:00", "fin": "09:30", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp203",
+      "nombre": "Cultura Política Boliviana",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp203-g1",
+          "numero": 1,
+          "docente": "Dr. Claudio Montaño",
+          "sesiones": [
+            { "dia": "martes", "inicio": "06:30", "fin": "08:00", "aula": "TP1" },
+            { "dia": "viernes", "inicio": "06:30", "fin": "08:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp204",
+      "nombre": "Historia de las Relaciones Internacionales",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp204-g1",
+          "numero": 1,
+          "docente": "Mgr. Edgar Flores",
+          "sesiones": [
+            { "dia": "martes", "inicio": "09:30", "fin": "11:00", "aula": "TP1" },
+            { "dia": "viernes", "inicio": "09:30", "fin": "11:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp205",
+      "nombre": "Métodos y Técnicas de Investigación",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp205-g1",
+          "numero": 1,
+          "docente": "Dra. Tania Aillon",
+          "sesiones": [
+            { "dia": "martes", "inicio": "11:00", "fin": "12:30", "aula": "TP4" },
+            { "dia": "viernes", "inicio": "11:00", "fin": "12:30", "aula": "TP4" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp206",
+      "nombre": "Dirección y Teoría de Conflictos",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp206-g1",
+          "numero": 1,
+          "docente": "Mgr. Fernando Viscarra",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "06:30", "fin": "08:00", "aula": "TP1" },
+            { "dia": "sabado", "inicio": "06:30", "fin": "08:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp207",
+      "nombre": "Derecho Constitucional y su Procedimiento",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp207-g1",
+          "numero": 1,
+          "docente": "Dr. Julio Veizaga",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "08:00", "fin": "09:30", "aula": "TP1" },
+            { "dia": "sabado", "inicio": "08:00", "fin": "09:30", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp208",
+      "nombre": "Relaciones Bolivia Estados Unidos",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp208-g1",
+          "numero": 1,
+          "docente": "Dr. Eduardo Lavayen",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "12:30", "fin": "14:00", "aula": "TP1" },
+            { "dia": "sabado", "inicio": "09:30", "fin": "11:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+
+
+    {
+      "id": "cp209",
+      "nombre": "Relaciones Bolivia Estados Unidos",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp209-g2",
+          "numero": 2,
+          "docente": "Dr. Henry Pinto",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "14:00", "fin": "15:30", "aula": "TP2" },
+            { "dia": "lunes", "inicio": "15:30", "fin": "17:00", "aula": "TP2" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp210",
+      "nombre": "Introducción al Pensamiento Político",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp210-g2",
+          "numero": 2,
+          "docente": "Dr. Juan Marcos",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "18:30", "fin": "20:00", "aula": "TP1" },
+            { "dia": "jueves", "inicio": "18:30", "fin": "20:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp211",
+      "nombre": "Dirección y Teoría de Conflictos",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp211-g2",
+          "numero": 2,
+          "docente": "Dr. Lorenzo Flores",
+          "sesiones": [
+            { "dia": "lunes", "inicio": "20:00", "fin": "21:30", "aula": "TP1" },
+            { "dia": "jueves", "inicio": "20:00", "fin": "21:30", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp212",
+      "nombre": "Métodos y Técnicas de Investigación",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp212-g2",
+          "numero": 2,
+          "docente": "Dra. Tania Aillon",
+          "sesiones": [
+            { "dia": "martes", "inicio": "15:30", "fin": "17:00", "aula": "TP1" },
+            { "dia": "jueves", "inicio": "14:00", "fin": "15:30", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp213",
+      "nombre": "Historia de las Relaciones Internacionales",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp213-g2",
+          "numero": 2,
+          "docente": "Dr. Edgar Flores",
+          "sesiones": [
+            { "dia": "martes", "inicio": "17:00", "fin": "18:30", "aula": "TP1" },
+            { "dia": "viernes", "inicio": "17:00", "fin": "18:30", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp214",
+      "nombre": "Cultura Política Boliviana",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp214-g2",
+          "numero": 2,
+          "docente": "Dr. Claudio Montaño",
+          "sesiones": [
+            { "dia": "martes", "inicio": "18:30", "fin": "20:00", "aula": "TP1" },
+            { "dia": "viernes", "inicio": "18:30", "fin": "20:00", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp215",
+      "nombre": "Pensamiento Político Latinoamericano",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp215-g2",
+          "numero": 2,
+          "docente": "Dr. Waldo Panozo",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "17:00", "fin": "18:30", "aula": "TP1" },
+            { "dia": "jueves", "inicio": "17:00", "fin": "18:30", "aula": "TP1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cp216",
+      "nombre": "Derecho Constitucional y su Procedimiento",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp216-g2",
+          "numero": 2,
+          "docente": "Dr. Erbin Tomicha",
+          "sesiones": [
+            { "dia": "miercoles", "inicio": "18:30", "fin": "20:00", "aula": "TP1" },
+            { "dia": "sabado", "inicio": "14:00", "fin": "15:30", "aula": "TP3" }
+          ]
+        }
+      ]
+    },
+
+
+    {
+      "id": "cp217",
+      "nombre": "Métodos y Técnicas de Investigación",
+      "anio": 2,
+      "grupos": [
+        {
+          "id": "cp217-g3",
+          "numero": 3,
+          "docente": "Dra. Ruth Trigo",
+          "sesiones": [
+            { "dia": "martes", "inicio": "08:00", "fin": "09:30", "aula": "PB2" },
+            { "dia": "viernes", "inicio": "08:00", "fin": "09:30", "aula": "PB2" }
+          ]
+        }
+      ]
     }
-
-
   ]
 }

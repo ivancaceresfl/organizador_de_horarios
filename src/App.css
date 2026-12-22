@@ -69,6 +69,76 @@
   font-size: 1.35rem;
 }
 
+.year-sidebar__selected {
+  margin-bottom: 1rem;
+  padding: 0.65rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  background: var(--color-fondo);
+}
+
+.year-sidebar__selected-title {
+  margin: 0 0 0.55rem;
+  color: var(--color-azul);
+  font-size: var(--fs-materia);
+}
+
+.year-sidebar__selected-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.year-sidebar__selected-item {
+  display: grid;
+  grid-template-columns: 0.3rem minmax(0, 1fr) 36px;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.year-sidebar__selected-color {
+  align-self: stretch;
+  border-radius: 999px;
+  background: var(--materia-color, var(--color-borde));
+}
+
+.year-sidebar__selected-info {
+  display: grid;
+  min-width: 0;
+  color: var(--color-texto);
+  font-size: var(--fs-sesion);
+  overflow-wrap: anywhere;
+}
+
+.year-sidebar__selected-info strong {
+  font-size: var(--fs-grupo);
+}
+
+.year-sidebar__remove {
+  min-width: 36px;
+  min-height: 36px;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.35rem;
+  color: var(--color-azul);
+  background: var(--color-superficie);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.year-sidebar__remove:hover {
+  background: var(--color-hover);
+}
+
+.year-sidebar__remove:focus-visible,
+.year-sidebar__group-filter:focus-visible {
+  outline: 2px solid var(--color-azul);
+  outline-offset: 2px;
+}
+
 .year-sidebar__year {
   border-top: 1px solid var(--color-borde);
 }
@@ -88,6 +158,36 @@
 .year-sidebar__group:focus-visible {
   outline: 2px solid var(--color-azul);
   outline-offset: 2px;
+}
+
+.year-sidebar__group-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0 0 0.65rem;
+}
+
+.year-sidebar__group-filter {
+  min-height: 36px;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 999px;
+  color: var(--color-azul);
+  background: var(--color-fondo);
+  font: inherit;
+  font-size: var(--fs-grupo);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.year-sidebar__group-filter:hover {
+  background: var(--color-hover);
+}
+
+.year-sidebar__group-filter[aria-pressed='true'] {
+  border-color: var(--color-azul);
+  color: var(--color-blanco);
+  background: var(--color-azul);
 }
 
 .year-sidebar__empty {
